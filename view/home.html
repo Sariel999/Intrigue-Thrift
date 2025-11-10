@@ -1,0 +1,21 @@
+        <header class="masthead">
+            <div class="container">
+                <div class="masthead-subheading">Ropa con historia, estilo con proposito</div>
+                <div class="masthead-heading text-uppercase">Intrigue Thrift</div>
+                <a class="btn btn-primary btn-xl text-uppercase" href="./view/catalogo.html" onclick="loadPage(event,this.href)">CATALOGO</a>
+            </div>
+        </header>
+        <script>
+            function loadPage(event,url){
+                event.preventDefault();
+                const main=document.getElementById('main-content');
+                main.innerHTML="<h1>main-content</h1>";
+                fetch(url).then(response=>response.text())
+                .then(html=> main.innerHTML=html)
+                .catch(err=> main.innerHTML=err)
+
+            }
+
+             
+                
+        </script>

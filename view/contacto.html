@@ -1,0 +1,103 @@
+<section class="page-section" id="contacto">
+  <div class="container">
+    <div class="text-center">
+      <h2 class="section-heading text-uppercase">Contacto</h2>
+      <h3 class="section-subheading text-muted">Envia tu informacion o mensaje a continuacion.</h3>
+    </div>
+    <form id="contactForm" method="get" action="" >
+      <div class="row align-items-stretch mb-5">
+        <div class="col-md-6">
+          <!-- Nombre -->
+          <div class="form-group mb-3">
+            <input class="form-control" id="nombre" type="text" placeholder="Tu nombre *" required maxlength="50" />
+            <div class="invalid-feedback">El nombre es obligatorio.</div>
+          </div>
+
+          <!-- Correo -->
+          <div class="form-group mb-3">
+            <input class="form-control" id="correo" type="email" placeholder="Tu correo electronico *" required />
+            <div class="invalid-feedback">Ingresa un correo valido.</div>
+          </div>
+
+          <!-- Contraseña -->
+          <div class="form-group mb-3">
+            <input class="form-control" id="contrasena" type="password" placeholder="Crea una contrasena *" required minlength="6" maxlength="20" />
+            <div class="invalid-feedback">La contrasena debe tener entre 6 y 20 caracteres.</div>
+          </div>
+
+          <!-- Telefono -->
+          <div class="form-group mb-3">
+            <input class="form-control" id="telefono" type="tel" placeholder="Tu telefono *" required pattern="[0-9]{10}" maxlength="10" />
+            <div class="invalid-feedback">El telefono debe tener 10 digitos.</div>
+          </div>
+
+          <!-- Edad -->
+          <div class="form-group mb-3">
+            <input class="form-control" id="edad" type="number" placeholder="Tu edad" min="10" max="100" />
+            <div class="invalid-feedback">Ingresa una edad valida.</div>
+          </div>
+
+          <!-- Pais -->
+          <div class="form-group mb-3">
+            <select class="form-select" id="pais" required>
+              <option value="" disabled selected>Selecciona tu pais *</option>
+              <option value="mexico">Mexico</option>
+              <option value="colombia">Colombia</option>
+              <option value="argentina">Argentina</option>
+              <option value="chile">Chile</option>
+              <option value="otro">Otro</option>
+            </select>
+            <div class="invalid-feedback">Selecciona un pais.</div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <!-- Mensaje -->
+          <div class="form-group form-group-textarea mb-3">
+            <textarea class="form-control" id="mensaje" placeholder="Tu mensaje *" required minlength="10" maxlength="300"></textarea>
+            <div class="invalid-feedback">El mensaje es obligatorio (10 a 300 caracteres).</div>
+          </div>
+
+          <!-- Comentarios adicionales -->
+          <div class="form-group form-group-textarea mb-3">
+            <textarea class="form-control" id="comentarios" placeholder="Comentarios adicionales (opcional)" maxlength="200"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mensaje de exito -->
+      <div class="d-none" id="submitSuccessMessage">
+        <div class="text-center text-white mb-3">
+          <div class="fw-bolder">Formulario enviado con exito!</div>
+          Gracias por contactarnos. Te responderemos pronto.
+        </div>
+      </div>
+
+      <!-- Mensaje de error -->
+      <div class="d-none" id="submitErrorMessage">
+        <div class="text-center text-danger mb-3">Error al enviar el mensaje!</div>
+      </div>
+
+      <!-- Botones -->
+      <div class="text-center">
+        <button class="btn btn-primary btn-xl text-uppercase me-2" id="submitButton" type="submit">Enviar mensaje</button>
+        <button class="btn btn-outline-dark btn-xl text-uppercase" type="reset">Limpiar</button>
+      </div>    
+    </form>
+  </div>
+  
+</section>
+        <script>
+            function loadPage(event,url){
+                event.preventDefault();
+                const main=document.getElementById('main-content');
+                main.innerHTML="<h1>main-content</h1>";
+                fetch(url).then(response=>response.text())
+                .then(html=> main.innerHTML=html)
+                .catch(err=> main.innerHTML=err)
+
+            }
+
+             
+                
+        </script>

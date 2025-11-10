@@ -1,0 +1,35 @@
+<section id="carrito" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center text-uppercase mb-4">Tu Carrito</h2>
+
+    <!-- Carrito vacío -->
+    <div id="cart-empty" class="text-center py-5 d-none">
+      <i class="bi bi-bag-x fs-1 text-muted mb-3"></i>
+      <p class="lead text-muted">Tu carrito está vacío. <a href="./view/catalogo.html" onclick="loadPage(event,this.href)">Explora el catálogo</a> y encuentra algo que te encante.</p>
+    </div>
+
+    <!-- Carrito con productos -->
+    <div id="cart-items">
+      <div class="row align-items-center border-bottom py-3">
+        <div class="col-md-2 text-center">
+          <img src="./public/img/catalogo/carhat.jpeg" alt="Producto" class="img-fluid rounded" >
+        </div>
+        <div class="col-md-4">
+          <h5 class="mb-0">Camisa Vintage</h5>
+          <small class="text-muted">Talla M · Excelente estado</small>
+        </div>
+        <div class="col-md-2 text-center">$29.90</div>
+        <div class="col-md-2 text-center">
+          <input type="number" class="form-control text-center" value="1" min="1" style="max-width: 80px;">
+        </div>
+        <div class="col-md-2 text-center fw-bold">$29.90</div>
+      </div>
+
+      <!-- Total -->
+      <div class="text-end mt-4">
+        <h5>Total: <span class="fw-bold">$29.90</span></h5>
+        <button class="btn btn-dark mt-2">Proceder al pago</button>
+      </div>
+    </div>
+  </div>
+</section>
